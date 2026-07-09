@@ -1,0 +1,92 @@
+/* ============================================================
+   Design tokens
+   Grounded in the subject: a physical, black-bodied cube with
+   6 fixed sticker colors. The app chrome stays quiet (paper +
+   graphite) so those 6 colors keep their meaning as functional
+   status indicators, not decoration.
+   ============================================================ */
+:root {
+  /* Surfaces */
+  --bg-paper: #f6f4ef;
+  --surface: #ffffff;
+  --surface-sunken: #eeece5;
+
+  /* Ink (referencing the cube's black plastic body/grid) */
+  --ink: #1c1c1e;
+  --ink-soft: #6b6b6e;
+  --ink-faint: #a8a6a0;
+  --line: #dedad0;
+
+  /* The 6 actual cube colors -- used only where they carry real
+     meaning (face status, swatches), never as page decoration. */
+  --cube-white: #f4f3ef;
+  --cube-yellow: #ffd500;
+  --cube-red: #c41e3a;
+  --cube-orange: #ff6b00;
+  --cube-green: #009e60;
+  --cube-blue: #0051ba;
+
+  --success: #009e60;
+  --error: #c41e3a;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "IBM Plex Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--cube-blue);
+  outline-offset: 2px;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

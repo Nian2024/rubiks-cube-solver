@@ -1,0 +1,22 @@
+{
+  "name": "rubiks-solver-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Rubik's Cube Solver from Photos - Phase 3 (camera capture UI)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.165.0",
+    "@react-three/fiber": "^8.17.5",
+    "@react-three/drei": "^9.109.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  }
+}
